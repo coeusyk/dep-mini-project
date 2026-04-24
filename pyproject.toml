@@ -1,0 +1,15 @@
+[project]
+name = "dep-mini-project"
+version = "0.1.0"
+description = "Air Quality Intelligence Dashboard using Open-Meteo APIs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+	"kaleido>=0.4.0",
+	"numpy==1.26.4",
+	"pandas==2.2.2",
+	"plotly>=6.1.1",
+	"requests==2.32.0",
+	"scipy==1.13.0",
+	"statsmodels==0.14.2",
+]
